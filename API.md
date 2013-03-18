@@ -99,7 +99,8 @@ Come si può notare, la risposta è **sempre** formata dai tre oggetti seguenti:
 
 # Elenco operazioni API
 
-* [API:Login](API_Login) (login utente)
+* [API:Login](API:Login) login utente
+* [API:Me](API:Me) dettagli sull'utente attualmente loggato
 
 
 ### Necessità particolari?
