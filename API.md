@@ -99,8 +99,8 @@ Come si può notare, la risposta è **sempre** formata dai tre oggetti seguenti:
 
 # Elenco operazioni API
 
-* [API:Login](API:Login) login utente
-* [API:Me](API:Me) dettagli sull'utente attualmente loggato
+* [API:Login](https://github.com/CroceRossaCatania/gaia/wiki/API:Login) login utente
+* [API:Me](https://github.com/CroceRossaCatania/gaia/wiki/API:Me) dettagli sull'utente attualmente loggato
 
 
 ### Necessità particolari?
