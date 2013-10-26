@@ -1,6 +1,6 @@
 ## Informazioni sul progetto gaia
 
-Per ulteriori informazioni sul progetto Gaia, [cliccare qui](http://gaia.cricatania.it/?p=about).
+Per ulteriori informazioni sul progetto Gaia, [cliccare qui](https://www.gaiacri.it/?p=public.about).
 
 ## API ed integrazione applicazioni con Gaia
 
@@ -8,4 +8,4 @@ Per informazioni sulle API e sul come integrare le applicazioni con Gaia, [veder
 
 ## Contattaci
 
-Per richieste d'aiuto o qualsiasi altra necessità siamo a disposizione con l'email **informatica@cricatania.it**.
+Per richieste d'aiuto o qualsiasi altra necessità siamo a disposizione con l'email **supporto@gaiacri.it**.
