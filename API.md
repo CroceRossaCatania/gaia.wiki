@@ -1,108 +1,91 @@
-### Perché le API
+# Le API di Gaia
 
-Il progetto Gaia vuole unire Croce Rossa e renderla cooperante ed efficiente.
+*Documento aggiornato al 4 gennaio 2013.*
 
-Al fine di ottenerne utilità, il software possiede un endpoint `REST` (delle API).
+**ATTENZIONE - QUESTO DOCUMENTO NON DESCRIVE LA VERSIONE DELLE API ATTUALMENTE IN PRODUZIONE. Per ulteriori informazioni, contattare info@gaia.cri.it.**
 
-Questo permette di **creare applicazioni che si integrano completamente con Gaia**, sia per quanto riguarda l'autenticazione (**single sign-on**/login centralizzato) in Croce Rossa, sia per quanto riguarda **l'accesso in lettura e scrittura alla totalità dei dati caricati sullo stesso sistema**.
+Questo documento descrive le API di Gaia, la modalita' di accesso, i metodi disponibili e la licenza d'uso dei dati che ogni applicazione deve rispettare.
 
-Accedere in modo automatizzato al progetto ed alla banca dati di Gaia permetterà lo **scambio di dati tra varie applicazioni**.
+## Ottenere accesso alle API di Gaia
 
-## Accesso alle API
+Se desideri ottenere accesso alle API di Gaia avrai bisogno di una API KEY.
+Per ottenere una API KEY, contattaci a `api@gaia.cri.it` con una descrizone del tuo progetto, dei dati che necessiti ed una stima di traffico generato dalla tua applicazione. Saremo felici di aiutarti.
 
-Non vi è attualmente alcuna necessità di registrare delle API key, in quanto l'accesso è libero. 
+## Licenza d'uso dei dati
 
-Si richiede però un contatto ad **informatica@cricatania.it**.
+Usando le API di Gaia si accetta la [licenza d'uso](#) per i dati ottenuti.
 
-**È importante capire** che la politica delle API key potrebbe variare da un momento all'altro. Se siamo a conoscenza del vostro progetto, è nostra premura contattarvi prima di qualsiasi cambiamento.
+E' per noi molto importante che sia chiara nella sua interezza a chiunque usi le API di Gaia al fine di garantire sicurezza e privacy agli utenti del sistema.
 
-## Comunicare con Gaia
+## Punto di accesso
 
-Per comunicare con Gaia, è necessario inviare richieste HTTP di tipo **POST**.
+Le API sono accessibili tramite HTTPS (solo con SSL) tramite richiesta di tipo POST a:
+```
+https://gaia.cri.it/api.php
+```
+Tutti i dati vengono ricevuti ed inviati usando la notazione [JSON](http://www.json.org).
 
-L'endpoint è: `http://gaia.cricatania.it/api.php?a=<AZIONE>`
+## Parametri della richiesta
 
-Dove `<AZIONE>` è il nome del comando da invocare.
+Ogni richiesta effettuata alle API deve contenere **un oggetto con almeno due parametri**:
 
-**NOTA BENE**: L'indirizzo potrebbe cambiare. Contattateci a informatica@cricatania.it ed informateci del vostro progetto - teniamoci in contatto. Al contempo sarà nostra premura avvisarvi di eventuali cambiamenti o sviluppi.
+1. `metodo` contenente il metodo richiesto;
+2. `sid` contenente l'ID della sessione attuale:
+  * **Prima richiesta**: non necessario, verra' assegnato dal sistema.
+  * **Tutte le altre**: deve essere impostato all'ultimo valore della stringa ricevuta da `sessione.id`.
+3. `key` contiene l'API KEY che hai ricevuto da noi
 
-_Momentaneamente, per motivi di priorità, le API sono in via di sviluppo in sola lettura._
-
-
-## Struttura di una richiesta
-
-La richiesta viene effettuata come una chiamata POST all'URL, ad es.:
-
-`http://gaia.cricatania.it/api.php?a=welcome`
-
-Come parametri, per tutte le chiamate, è opportuno **TRASMETTERE VIA POST IL PARAMETRO `sid`** che contiene il codice della sessione. Questo viene preso a catena dal parametro `session.id` e posto come parametro `sid` della richiesta successiva. Ovvia eccezione è la prima richiesta (`welcome`) che fornirà il primo codice di sessione.
-
-Questa - ovvero `welcome` - dovrebbe essere effettuata **preliminarmente alle operazioni da parte ogni applicativo**, in quanto permette di determinare lo stato di funzionamento o, ad esempio, manutenzione di Gaia.
-
-## Struttura di una risposta
-
-```javascript
+```json
 {
-    "request": {
-        "action": "welcome",
-        "parameters": {
-            "a": "welcome"
-        },
-        "time": {
-            "date": "2013-03-18 15:05:33",
-            "timezone_type": 3,
-            "timezone": "Europe\/Rome"
-        }
-    },
-    "session": {
-        "id": "ef92acf2e8b6085672e39b4e84df897a7d0b625c779",
-        "status": "anonymous",
-        "user": false,
-        "expires": {
-            "date": "2013-03-18 14:05:33",
-            "timezone_type": 1,
-            "timezone": "+00:00"
-        }
-    },
-    "response": {
-        "version": 1,
-        "name": "Diefenbaker",
-        "vendor": "Croce Rossa Italiana",
-        "copyright": "\u00a92012 Croce Rossa Italiana",
-        "status": "Online and working",
-        "docs": "No publicy available docs yet."
-    }
+  "metodo": "volontario",
+  "sid":    "cb7989a10f359b7cbe2049862eed9ed4bbdb69f1181",
+  "key":    "e2049862eed9ed4bbdb69f1181cb7989a1110bbdb69",
+  <parametri>
 }
 ```
 
-Come si può notare, la risposta è **sempre** formata dai tre oggetti seguenti:
+## Formato della risposta
 
-1. **request** : Questo contiene l'azione richiamata e conferma la ricezione dei parametri POST inviati.
- * **request.parameters** elenca i parametri POST ricevuti correttamente.
- * **request.time** contiene informazioni sull'orario del server, che dovrebbe essere usato come punto di riferimento per tutte le operazioni che riguardano le marche temporali.
+Ogni risposta avra' un formato simile in caso di successo:
 
 
-2. **session** : Contiene informazioni sulla sessione. 
- * **session.id** contiene il codice della sessione. **IMPORTANTE**: Questo dovrà essere inviato come parametro `sid` ad **OGNI** richiesta successiva, al fine di mantenere la sessione attiva (anche se non si ha intenzione di effettuare il login).
- * **session.status** contiene `anonymous` o `logged`, a seconda dello stato dell'utente;
- * **session.user** contiene `false` oppure un oggetto che rappresenta il volontario identificato;
- * **session.expires** contiene l'informazione temporale sulla scadenza della sessione. Notasi che questa viene post posta ad ogni richiesta e dovrebbe quindi essere aggiornata internamente al software ad ogni nuova richiesta.
+```json
+{
+  "richiesta":   {
+    "metodo":       <metodo>,
+    "parametri":    { <parametri> },
+    "data":         "20140102T020042Z0000"
+  },
+  "sessione":    { 
+    "id":           "cb7989a10f359b7cbe2049862eed9ed4bbdb69f1181",
+    "identificato": true,
+    "utente":       {
+      "id":           218,
+      "nome":         "Alfio Emanuele",
+      "cognome":      "Fresta"
+    }
+  },
+  "tempo": 0.00690,
+  "risposta": {
+    <risposta>
+  },
+  "errore": null
+}
+```
 
-
-3. **response** : Contiene la risposta del server.
-
- ** IN CASO DI ERRORE **, sarà sempre presente:
- * **response.error**, contenente
- * * **response.error.code** ovvero il codice dell'errore;
- * * **response.error.message** ovvero un messaggio sintetico sull'errore;
-
-
-# Elenco operazioni API
-
-* [API:Login](https://github.com/CroceRossaCatania/gaia/wiki/API:Login) login utente
-* [API:Me](https://github.com/CroceRossaCatania/gaia/wiki/API:Me) dettagli sull'utente attualmente loggato
-
-
-### Necessità particolari?
-
-Se doveste avere urgenza o priorità per determinate funzioni o accesso a certi dati, contattateci ad informatica@cricatania.it e cercheremo di accontentarvi.
+* `richiesta` contiene i dati della richiesta ricevuta
+  * `richiesta.metodo` e' una stringa che contiene il nome del metodo ricevuto
+  * `richiesta.parametri` e' un oggetto contenente i parametri della richiesta
+  * `richiesta.data` e' il timestamp, formato ISO 8601, della ricezione della richiesta
+* `sessione` contiene i dati relativi all'utente identificato ed alla sessione
+  * `sessione.id` contiene un codice unico della sessione attuale. **NOTA**: Questo deve essere usato come parametro `sid` della successiva richiesta
+  * `sessione.identificato` e' un flag booleano che verifica se l'utente e' identificato o meno (anonimo)
+  * `sessione.utente`, se l'utente e' anonimo, e' `null`, altrimenti oggetto con:
+    * `sessione.utente.id` codice dell'utente attuale
+    * `sessione.utente.nome` nome dell'utente attuale
+    * `sessione.utente.cognome` cognome dell'utente attuale
+* `tempo` e' il tempo di risposta delle API in millisecondi
+* `risposta` e' l'oggetto che contiene la risposta del server
+* `errore` e' presente, al posto di `risposta`, quando la richiesta non e' valida o ha generato un errore:
+  * `errore.codice` contiene il numero di errore
+  * `errore.messaggio` contiene un messaggio descrittivo dell'errore
