@@ -20,7 +20,7 @@ E' per noi molto importante che sia chiara nella sua interezza a chiunque usi le
 ## Punto di accesso
 
 Le API sono accessibili tramite HTTPS (solo con SSL) tramite richiesta di tipo POST a:
-```
+```url
 https://gaia.cri.it/api.php
 ```
 Tutti i dati vengono ricevuti ed inviati usando la notazione [JSON](http://www.json.org).
