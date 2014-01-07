@@ -68,8 +68,8 @@ Ogni risposta avra' un formato simile in caso di successo:
   "tempo": 0.00690,
   "risposta": {
     <risposta>
+    // "errore": { ... }
   },
-  "errore": null
 }
 ```
 
@@ -86,6 +86,6 @@ Ogni risposta avra' un formato simile in caso di successo:
     * `sessione.utente.cognome` cognome dell'utente attuale
 * `tempo` e' il tempo di risposta delle API in millisecondi
 * `risposta` e' l'oggetto che contiene la risposta del server
-* `errore` e' presente, al posto di `risposta`, quando la richiesta non e' valida o ha generato un errore:
-  * `errore.codice` contiene il numero di errore
-  * `errore.messaggio` contiene un messaggio descrittivo dell'errore
+* `risposta.errore` e' presente quando la richiesta non e' valida o ha generato un errore:
+  * `risposta.errore.codice` contiene il numero di errore
+  * `risposta.errore.messaggio` contiene un messaggio descrittivo dell'errore
