@@ -89,3 +89,17 @@ Ogni risposta avra' un formato simile in caso di successo:
 * `risposta.errore` e' presente quando la richiesta non e' valida o ha generato un errore:
   * `risposta.errore.codice` contiene il numero di errore
   * `risposta.errore.messaggio` contiene un messaggio descrittivo dell'errore
+
+## Chiamate
+
+Questa sezione non e' completa. Per testare, lanciare i comandi seguenti da console di Chrome.
+
+### Elenco attivita
+```javascript
+api('attivita', {inizio:'2013-12-16T00:00:00.000Z', fine:'2013-12-20T00:00:00.000Z'}, function(x){console.log(x);});
+```
+
+### Informazioni su di me
+```javascript
+api('attivita', {inizio:'2013-12-16T00:00:00.000Z', fine:'2013-12-20T00:00:00.000Z'}, function(x){console.log(x);});
+```
