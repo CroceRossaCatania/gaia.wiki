@@ -101,5 +101,5 @@ api('attivita', {inizio:'2013-12-16T00:00:00.000Z', fine:'2013-12-20T00:00:00.00
 
 ### Informazioni su di me
 ```javascript
-api('attivita', {inizio:'2013-12-16T00:00:00.000Z', fine:'2013-12-20T00:00:00.000Z'}, function(x){console.log(x);});
+api('me', {}, function(x){console.log(x);});
 ```
