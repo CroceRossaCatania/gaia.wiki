@@ -92,14 +92,24 @@ Ogni risposta avra' un formato simile in caso di successo:
 
 ## Chiamate
 
-Questa sezione non e' completa. Per testare, lanciare i comandi seguenti da console di Chrome.
-
-### Elenco attivita
+Questa sezione non e' completa. Per testare le API, e' consigliato usare la Console (F12 -> Console) di Google Chrome, con la seguente funzione:
 ```javascript
-api('attivita', {inizio:'2013-12-16T00:00:00.000Z', fine:'2013-12-20T00:00:00.000Z'}, function(x){console.log(x);});
+api( stringa NomeMetodo, oggetto parametri, funzione callback );
+```
+Esempio:
+```javascript
+api(
+    'attivita',
+    {
+        inizio: '2013-12-16T00:00:00.000Z',
+        fine:   '2013-12-20T00:00:00.000Z'
+    },
+    function(x){
+        console.log(x);
+    }
+);
 ```
 
-### Informazioni su di me
-```javascript
-api('me', {}, function(x){console.log(x);});
-```
+### Rubrica chiamate
+
+* [Login e logout](https://github.com/CroceRossaCatania/gaia/wiki/API:Login)
