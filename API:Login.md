@@ -1,79 +1,51 @@
-# Richiesta
+Questo documento descrive la procedura di login usando le nuove API (attive da Gennaio 2014).
 
-## Azione: `login`
+## Procedura di Login
 
-## Parametri POST
- * `email`: l'email dell'utente
- * `password`: password dell'utente
+1. **Opzionale**:Chiamare il metodo `ciao` con il parametro `sid` dell'ultima sessione e verificare il flag `sessione.identificato` per controllare se la sessione e' ancora valida (utente gia' identificato).
+2. **Richiedere un URL di login**: Chiamando `login`, `risposta.url` conterra' un URL (es. https://gaia.cri.it/?p=login&token=CODICETOKEN).
+3. **Aprire il browser del dispotivio e lasciare effettuare il login all'utente**. Non interferire con il comportamento del browser o javascript.
+4. **Controllare in background lo stato del login**. Chiamando `ciao` periodicamente e controllando `sessione.identificato` sara' possibile controllare lo stato del login. Una volta effettuato, chiudere il browser e continuare.
+5. **Opzionale**: Quando finito, chiamare `logout` per terminare la sessione.
 
-# Risposta
 
-## Campo mancante
+# Richieste
 
-```javascript
+## Metodo: `login`
+
+### Parametri POST JSON
+ * `metodo`: "login"
+ * `key`: API Key dell'applicazione
+
+### Risposta esempio
+```json
 {
-    [...],
-    "response": {
-        "error": {
-            "code": 1011,
-            "message": "Field missing",
-            "timestamp": 1363616751,
-            "log": "20130318152551 [ERR #1011]: Field missing\temail\n",
-            "extra": "email"
-        }
-    }
-}
-```
-
-## Email errata
-
-```javascript
-{
-    [...],
-    "response": {
-        "email": "wroing",
-        "password": "wrong",
-        "login": false
-    }
-}
-```
-
-## Password errata
-
-```javascript
-{
-    [...],
-    "response": {
-        "email": "correct",
-        "password": "wrong",
-        "login": false
-    }
-}
-```
-
-
-## Login effettuato
-```javascript
-{
-    [...],
-     "session": {
-        "id": "2ba8e393f7d53bd9ab69e1a7bf02662dc45ab7be212",
-        "status": "logged",
-        "user": {
-            "id": "218",
-            "nome": "Alfio Emanuele",
-            "cognome": "Fresta"
-        },
-        "expires": {
-            "date": "2013-03-18 14:29:26",
-            "timezone_type": 1,
-            "timezone": "+00:00"
-        }
+    <...>,
+    "sessione": {
+        <...>,
+        "identificato": false,
+        "id": "f2bb4cbc25646b9f4095386bcb44167a3b7d982b873"
     },
-    "response": {
-        "email": "correct",
-        "password": "correct",
-        "login": true
+    "risposta": {
+        "url": "https://gaia.cri.it/?p=login&token=tyK8e3QGrFlVsAYx2aLpbmjRIg"
+    }
+}
+```
+
+
+## Metodo: `logout`
+
+### Parametri POST JSON
+ * `metodo`: "logout"
+ * `sid`: codice sessione da `sessione.id`
+ * `key`: API Key dell'applicazione
+
+### Risposta esempio
+```json
+{
+    <...>,
+    "risposta": {
+        "ok": true
     }
 }
 ```
