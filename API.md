@@ -2,7 +2,7 @@
 
 *Documento aggiornato al 4 gennaio 2013.*
 
-**ATTENZIONE - QUESTO DOCUMENTO NON DESCRIVE LA VERSIONE DELLE API ATTUALMENTE IN PRODUZIONE. Per ulteriori informazioni, contattare info@gaia.cri.it.**
+**QUESTO DOCUMENTO DESCRIVE LA VERSIONE DELLE API ATTUALMENTE IN PRODUZIONE. Per ulteriori informazioni, contattare info@gaia.cri.it.**
 
 Questo documento descrive le API di Gaia, la modalita' di accesso, i metodi disponibili e la licenza d'uso dei dati che ogni applicazione deve rispettare.
 
