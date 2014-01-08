@@ -92,7 +92,8 @@ Ogni risposta avra' un formato simile in caso di successo:
 
 ## Chiamate
 
-Questa sezione non e' completa. Per testare le API, e' consigliato usare la Console (F12 -> Console) di Google Chrome, con la seguente funzione:
+Questa sezione non e' completa. Per testare le API, e' consigliato usare la Console (F12 -> Console) di Google Chrome, con la seguente funzione. *Nota, viene ereditata ed usata la sessione dell'utente in browser.*
+
 ```javascript
 api( stringa NomeMetodo, oggetto parametri, funzione callback );
 ```
