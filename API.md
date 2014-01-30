@@ -6,6 +6,8 @@
 
 Questo documento descrive le API di Gaia, la modalita' di accesso, i metodi disponibili e la licenza d'uso dei dati che ogni applicazione deve rispettare.
 
+PER ULTERIORI INFORMAZIONI E DOCUMENTAZIONE, CONTATTA `api@gaia.cri.it`.
+
 ## Ottenere accesso alle API di Gaia
 
 Se desideri ottenere accesso alle API di Gaia avrai bisogno di una API KEY.
