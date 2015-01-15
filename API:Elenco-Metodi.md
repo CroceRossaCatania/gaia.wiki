@@ -17,8 +17,8 @@ Ottiene l'elenco dei turni tra `inizio` e `fine` a cui l'utente identificato puo
     "risposta": {
         "turni": [
             {
-              "turno: {"id": "25266", "nome": "Mattina"},
-              "attivita: {"id": "185", "nome": "Catania - Centrale Operativa e Eccedenza 118 -"},
+              "turno": {"id": "25266", "nome": "Mattina"},
+              "attivita": {"id": "185", "nome": "Catania - Centrale Operativa e Eccedenza 118 -"},
               "colore": "#14CC00",
               "fine": "2015-01-12T14:00:00+01:00",
               "inizio": "2015-01-12T07:00:00+01:00",
