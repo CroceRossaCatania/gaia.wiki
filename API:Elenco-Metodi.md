@@ -23,14 +23,14 @@ Ottiene l'elenco dei turni tra `inizio` e `fine` a cui l'utente identificato puo
               fine: "2015-01-12T14:00:00+01:00",
               inizio: "2015-01-12T07:00:00+01:00",
               organizzatore: {
-                coordinate: ["37.5142589", "15.0844381"]
-                email: "cp.catania@cri.it"
-                id: "24"
-                indirizzo: "Via Etnea, 353, 95125 Catania CT, Italia"
-                nome: "Catania"
-                telefono: "095434129"
+                coordinate: ["37.5142589", "15.0844381"],
+                email: "cp.catania@cri.it",
+                id: "24",
+                indirizzo: "Via Etnea, 353, 95125 Catania CT, Italia",
+                nome: "Catania",
+                telefono: "095434129",
                 volontari: 632
-              }
+              },
               url: "https://gaia.cri.it/?p=attivita.scheda&id=185#25266"
             },
             ...
