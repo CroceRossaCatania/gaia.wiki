@@ -33,7 +33,7 @@ Ottiene l'elenco dei turni tra `inizio` e `fine` a cui l'utente identificato puo
               },
               "url": "https://gaia.cri.it/?p=attivita.scheda&id=185#25266"
             },
-            ...
+            <...>
     }
 }
 ```
