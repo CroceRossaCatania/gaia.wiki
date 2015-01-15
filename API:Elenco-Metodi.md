@@ -10,6 +10,8 @@ Ottiene l'elenco dei turni tra `inizio` e `fine` a cui l'utente identificato puo
  * `inizio`: **String** Data di inizio range in formato ISO 8601
  * `fine`: **String** Data di fube range in formato ISO 8601
  * `key`: API Key dell'applicazione
+ * `sid`: Codice di sessione valido
+
 
 ### Risposta esempio
 ```json
@@ -39,6 +41,15 @@ Ottiene l'elenco dei turni tra `inizio` e `fine` a cui l'utente identificato puo
 ```
 
 
+## Metodo: `io`
+Ottiene i dati anagrafici, di appartenenza e delle delegazioni attuali relativamente all'utente identificato.
+
+### Parametri POST JSON
+ * `metodo`: "io"
+ * `key`: API Key dell'applicazione
+ * `sid`: Codice di sessione valido
+
+### Risposta esempio
 ```json
 {
   "risposta": {
@@ -67,3 +78,24 @@ Ottiene l'elenco dei turni tra `inizio` e `fine` a cui l'utente identificato puo
       ],
       "delegazioni": []
 ```
+
+## Metodo: `comitati`
+Ottiene l'albero dei Comitati aderenti al progetto Gaia (livello: Nazionale, Regionale, Provinciale, Locale, Unita' territoriale).
+
+### Parametri POST JSON
+ * `metodo`: "comitati"
+ * `key`: API Key dell'applicazione
+
+
+## Metodo: `volontari:cerca`
+Effettua una ricerca di volontari, nel dominio di competenza dell'utente identificato. Vari parametri per il filtraggio dei risultati sono disponibili.
+
+### Parametri POST JSON
+ * `metodo`: "volontari:cerca"
+ * `key`: API Key dell'applicazione
+ * `sid`: Codice di sessione valido
+ * `query`: **String** *Obbligatorio* Query di ricerca (FULLTEXT). Agisce su Nome, Cognome, Email, Codice Fiscale, Codice Tesserino
+ * `pagina`: **Int** *Opzionale* Pagina dei risultati di ricerca (per paginazione)
+ * `perPagina`: **Int** *Opzionale* Numero di risultati di ricerca da mostrare per pagina (per paginazione). Default 1.
+
+
