@@ -99,3 +99,13 @@ Effettua una ricerca di volontari, nel dominio di competenza dell'utente identif
  * `perPagina`: **Int** *Opzionale* Numero di risultati di ricerca da mostrare per pagina (per paginazione). Default 1.
 
 
+## Altri metodi
+
+Altri metodi sono disponibili per operazioni come:
+* Accettazione autorizzazioni a partecipare
+* Like / Dislike (conteggio ed applicazione)
+* Lettura dei messaggi di posta (In entrata ed In uscita)
+* Rubrica dei delegati `rubrica:delegati`
+* Rubrica dei volontari `rubrica`
+
+Per ulteriori informazioni su questi metodi contattateci ad api@gaia.cri.it.
