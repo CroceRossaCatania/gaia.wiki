@@ -116,3 +116,4 @@ api(
 ### Rubrica chiamate
 
 * [Login e logout](https://github.com/CroceRossaCatania/gaia/wiki/API:Login)
+* [Elenco altri metodi](https://github.com/CroceRossaCatania/gaia/wiki/API:Elenco_Metodi)
