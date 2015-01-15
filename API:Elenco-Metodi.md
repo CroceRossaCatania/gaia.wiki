@@ -38,3 +38,32 @@ Ottiene l'elenco dei turni tra `inizio` e `fine` a cui l'utente identificato puo
 }
 ```
 
+
+```json
+{
+  "risposta": {
+    "anagrafica": {
+      "avatar": {
+        "10": "https://gaia.cri.it/upload/avatar/10/22.jpg?t=1421335171",
+        "20": "https://gaia.cri.it/upload/avatar/20/22.jpg?t=1421335171",
+        "80": "https://gaia.cri.it/upload/avatar/80/22.jpg?t=1421335171"
+      },
+      "cellulare": "3892434826",
+      "cellulareServizio": "",
+      "codiceFiscale": "FRSLMN94M19XXXXW",
+      "cognome": "Fresta",
+      "dataNascita": "10/10/1974",
+      "email": "alfio.emanuele.f@gmail.com",
+      "emailServizio": null,
+      "nome": "Alfio Emanuele",
+      "sesso": "Maschio",
+      "appartenenze": [
+        {
+          "comitato": {"id": "24", "nome": "Catania"},
+          id: "5181"
+          "inizio": "2013-09-30T20:11:50+02:00"
+          stato: {"id": 40, "nome": "Volontario"}
+        }
+      ],
+      "delegazioni": []
+```
