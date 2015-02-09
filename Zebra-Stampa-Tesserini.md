@@ -52,11 +52,13 @@ Per la stampa del PDF e' stato usato Adobe Reader, ultima versione disponibile d
 
 ### Ho un'altra stampante, quali sono le impostazioni?
 
-Purtroppo non abbiamo una risposta a tutte le domande. L'avessimo...
+Purtroppo attualmente non abbiamo altre impostazioni. Se hai deciso di avventurarti nell'acquisto ed uso di un'altra stampante, metti in conto che potrebbe volerci una lunga serie di tentativi per ottenere il Tesserino Perfetto - ma niente paura, e' solo questione di metterci un po' d'impegno. 
 
-1. Sperimenta, tanto!
-2. Tieni traccia di tutte le modifiche che fai
-3. Condividi i risultati! Invia impostazioni e nome stampante a **sviluppo@gaia.cri.it**.
+Guida alla felicita':
+
+1. Sperimenta, tanto! Prova tante configurazioni per la tua stampante;
+2. Tieni traccia di tutte le modifiche che fai (anche foto allo schermo van bene);
+3. Condividi i risultati! Quando ottieni una configurazioen soddisfacente, invia le impostazioni ed il nome stampante a **sviluppo@gaia.cri.it** - potrebbero aiutare qualcun altro!
 
 ### Questo e' ridicolo, i tesserini dovrebbero essere pronti alla stampa.
 
