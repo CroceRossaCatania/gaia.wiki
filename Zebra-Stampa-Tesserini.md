@@ -1,4 +1,4 @@
-Questa pagina conteiene le impostazioni che sono state usate dal Team di Gaia per la Stampa dei Tesserini usando la stampante Zembra al Jump di Dicembre 2014.
+Questa pagina conteiene le impostazioni che sono state usate dal Team di Gaia per la Stampa dei Tesserini usando la stampante **Zembra ZXP 8** al Jump di Dicembre 2014.
 
 Le modifiche sono state fatte ai seguenti livelli:
 
@@ -45,6 +45,24 @@ Per la stampa del PDF e' stato usato Adobe Reader, ultima versione disponibile d
 | Preserve CYMK Primaries     | YES    |
 | Print as Image              | NO     |
 
+
+---------------
+
+# FAQs
+
+### Ho un'altra stampante, quali sono le impostazioni?
+
+Purtroppo non abbiamo una risposta a tutte le domande. L'avessimo...
+
+1. Sperimenta, tanto!
+2. Tieni traccia di tutte le modifiche che fai
+3. Condividi i risultati! Invia impostazioni e nome stampante a **sviluppo@gaia.cri.it**.
+
+### Questo e' ridicolo, i tesserini dovrebbero essere pronti alla stampa.
+
+Non e' cosi' che funziona, amico. La felicita' e' dura da raggiungere e ognuno deve seguire il proprio, personale, percorso per arrivarci. Lo stesso vale per la stampa dei tesserini di Croce Rossa.
+
+(No, davvero, ogni stampante ha i suoi parametri intrinsechi e non esiste un modo per garantire la perfezione senza interazione da parte di un umano!)
 
 ---------------
 
