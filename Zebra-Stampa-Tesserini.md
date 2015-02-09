@@ -44,3 +44,14 @@ Per la stampa del PDF e' stato usato Adobe Reader, ultima versione disponibile d
 | Preserve Black              | YES    |
 | Preserve CYMK Primaries     | YES    |
 | Print as Image              | NO     |
+
+
+---------------
+
+# *That's all folks!*
+
+La stampa su tesserini, come e' noto, e' un'arte imperfetta. Queste impostazioni sono state ottenute dalla Squadra di Gaia dopo una serie infinita di tentativi, che ha visto i nostri eroi riuscire nell'opera di Stampa alle 5 di un mattino piuttosto stanco, all'ultimo piano di un Hotel.
+
+![image](https://cloud.githubusercontent.com/assets/621062/6117367/e2e5755c-b0ab-11e4-934c-2f0cdad9780d.png)
+
+*Illustrazione 1: Membri della Squadra di Gaia immersi nella progettazione e sperimentazione delle nuove combinazioni di Stampa*
