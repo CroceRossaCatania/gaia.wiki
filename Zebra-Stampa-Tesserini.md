@@ -1,5 +1,10 @@
 Questa pagina conteiene le impostazioni che sono state usate dal Team di Gaia per la Stampa dei Tesserini usando la stampante Zembra al Jump di Dicembre 2014.
 
+Le modifiche sono state fatte ai seguenti livelli:
+
+1. **Impostazioni di Stampa**, usando il pannello di gestione della Stampante dei Driver Zebra;
+2. **Avanzate di Adobe Reader**, dalla schermata di stampa dello stesso programma.
+
 # Impostazioni di Stampa
 
 Per la Stampa e' stato utilizzato un PC con Windows 7 ed i driver proprietari Zebra. Sono di seguito riassunti i parametri modificati in ogni sezione delle Proprieta' di Stampa (Pannello di Controllo > Stampanti > Zebra > Proprieta'). I valori non descritti son stati lasciati come di default.
@@ -16,3 +21,26 @@ Le proprieta' di stampa dovrebbero assomigliare a [questa schermata](https://clo
 | Gamma (mid-range darkness) | -1     |
 | Saturation (vividness)     | 3      |
 | Red                        | 4      |
+
+## Pannello "Card Setup"
+
+| Nome parametro     | Valore                 |
+|--------------------|------------------------|
+| Card type in use   | PVC,MIFARE,1K          |
+| Image size         | Edge to edge           |
+| Ribbon combination | YMCK Front / YMCK Back |
+| Lamination mode    | Top                    |
+
+(*Forse qui bisognava modificare qualcosa in "Front K extraction" e "Back K extraction" - se qualcuno e' in grado di fare uno screenshot a tale schermata ed [inviarmelo per e-mail](alfio.emanuele.f@gmail.com) sarei in grado di dare maggiori istruzioni*)
+
+# Impostazioni di Stampa Adobe
+
+Per la stampa del PDF e' stato usato Adobe Reader, ultima versione disponibile da Adobe.com. Prima della stampa, "Advanced"/"Avanzate" e' stato modificato come da [questa immagine](https://cloud.githubusercontent.com/assets/621062/6117292/4e859f5e-b0ab-11e4-8376-83d29622d7ba.png):
+
+| Nome parametro              | Valore |
+|-----------------------------|--------|
+| Let printer determine color | YES    |
+| Treat grays as K-only grays | YES    |
+| Preserve Black              | YES    |
+| Preserve CYMK Primaries     | YES    |
+| Print as Image              | NO     |
