@@ -31,7 +31,7 @@ Le proprieta' di stampa dovrebbero assomigliare a [questa schermata](https://clo
 | Ribbon combination | YMCK Front / YMCK Back |
 | Lamination mode    | Top                    |
 
-(*Forse qui bisognava modificare qualcosa in "Front K extraction" e "Back K extraction" - se qualcuno e' in grado di fare uno screenshot a tale schermata ed [inviarmelo per e-mail](alfio.emanuele.f@gmail.com) sarei in grado di dare maggiori istruzioni*)
+(*Forse qui bisognava modificare qualcosa in "Front K extraction" e "Back K extraction" - se qualcuno e' in grado di fare uno screenshot a tale schermata ed [inviarmelo per e-mail](mailto:alfio.emanuele.f@gmail.com) sarei in grado di dare maggiori istruzioni*)
 
 # Impostazioni di Stampa Adobe
 
