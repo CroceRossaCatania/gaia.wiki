@@ -62,9 +62,7 @@ Guida alla felicita':
 
 ### Questo e' ridicolo, i tesserini dovrebbero essere pronti alla stampa.
 
-Non e' cosi' che funziona, amico. La felicita' e' dura da raggiungere e ognuno deve seguire il proprio, personale, percorso per arrivarci. Lo stesso vale per la stampa dei tesserini di Croce Rossa.
-
-(No, davvero, ogni stampante ha i suoi parametri intrinsechi e non esiste un modo per garantire la perfezione senza interazione da parte di un umano!)
+No. Ogni modello di stampante per tesserini ha i suoi parametri intrinsechi e non esiste un modo per garantire la perfezione senza interazione da parte di un umano.
 
 ---------------
 
