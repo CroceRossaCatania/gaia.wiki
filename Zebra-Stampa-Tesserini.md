@@ -58,7 +58,7 @@ Guida alla felicita':
 
 1. Sperimenta, tanto! Prova tante configurazioni per la tua stampante;
 2. Tieni traccia di tutte le modifiche che fai (anche foto allo schermo van bene);
-3. Condividi i risultati! Quando ottieni una configurazioen soddisfacente, invia le impostazioni ed il nome stampante a **sviluppo@gaia.cri.it** - potrebbero aiutare qualcun altro!
+3. Condividi i risultati! Quando ottieni una configurazioen soddisfacente, invia le impostazioni ed il nome stampante a **info@gaia.cri.it** - potrebbero aiutare qualcun altro!
 
 ### Questo e' ridicolo, i tesserini dovrebbero essere pronti alla stampa.
 
