@@ -8,4 +8,4 @@ Per informazioni sulle API e sul come integrare le applicazioni con Gaia, [veder
 
 ## Contattaci
 
-Per richieste d'aiuto o qualsiasi altra necessità siamo a disposizione con l'email **supporto@gaiacri.it**.
+Per richieste d'aiuto o qualsiasi altra necessità siamo a disposizione con l'email **supporto@gaia.cri.it**.
