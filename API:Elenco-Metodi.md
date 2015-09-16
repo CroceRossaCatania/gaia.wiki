@@ -94,7 +94,7 @@ Effettua una ricerca di volontari, nel dominio di competenza dell'utente identif
  * `metodo`: "volontari:cerca"
  * `key`: API Key dell'applicazione
  * `sid`: Codice di sessione valido
- * `query`: **String** *Obbligatorio* Query di ricerca (FULLTEXT). Agisce su Nome, Cognome, Email, Codice Fiscale, Codice Tesserino
+ * `query`: **String** *Opzionale* Query di ricerca (FULLTEXT). Agisce su Nome, Cognome, Email, Codice Fiscale, Codice Tesserino. Se vuoto, elenco completo.
  * `pagina`: **Int** *Opzionale* Pagina dei risultati di ricerca (per paginazione)
  * `perPagina`: **Int** *Opzionale* Numero di risultati di ricerca da mostrare per pagina (per paginazione). Default 1.
 
