@@ -19,10 +19,10 @@ Le proprieta' di stampa dovrebbero assomigliare a [questa schermata](https://clo
 | Brightness                 | -4     |
 | Contrast                   | 3      |
 | Gamma (mid-range darkness) | -1     |
-| Saturation (vividness)     | 3      |
-| Red                        | 4      |
+| Saturation (vividness)     | 2      |
+| Red                        | 2      |
 | Sharpening filter          | High   |
-| Preheat                    | 0%   |
+| Preheat                    | 0%     |
 
 ## Pannello "Card Setup"
 
@@ -33,7 +33,8 @@ Le proprieta' di stampa dovrebbero assomigliare a [questa schermata](https://clo
 | Ribbon combination | YMCK Front / YMCK Back |
 | Lamination mode    | Top                    |
 
-(*Forse qui bisognava modificare qualcosa in "Front K extraction" e "Back K extraction" - se qualcuno e' in grado di fare uno screenshot a tale schermata ed [inviarmelo per e-mail](mailto:alfio.emanuele.f@gmail.com) sarei in grado di dare maggiori istruzioni*)
+Configurare sia **Front K extraction** che **Back K extraction** come da questa fotografia:
+![image](https://cloud.githubusercontent.com/assets/621062/10317125/dd325038-6c5a-11e5-82df-18a75d3e1b6f.png)
 
 # Impostazioni di Stampa Adobe
 
