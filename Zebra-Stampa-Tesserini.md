@@ -21,6 +21,8 @@ Le proprieta' di stampa dovrebbero assomigliare a [questa schermata](https://clo
 | Gamma (mid-range darkness) | -1     |
 | Saturation (vividness)     | 3      |
 | Red                        | 4      |
+| Sharpening filter          | High   |
+| Preheat                    | 0%   |
 
 ## Pannello "Card Setup"
 
