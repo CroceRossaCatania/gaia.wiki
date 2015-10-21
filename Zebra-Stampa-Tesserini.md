@@ -1,4 +1,4 @@
-Questa pagina contiene le impostazioni che sono state usate dal Team di Gaia per la Stampa dei Tesserini usando la stampante **Zembra ZXP 8** al Jump di Dicembre 2014.
+Questa pagina contiene le impostazioni che sono state usate dal Team di Gaia per la Stampa dei Tesserini usando la stampante **Zembra ZXP 8** al Jump di Dicembre 2014. I parametri sono stati migliorati successivamente (**Ottobre 2015**).
 
 Le modifiche sono state fatte ai seguenti livelli:
 
