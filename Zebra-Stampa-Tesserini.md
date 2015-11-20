@@ -1,6 +1,10 @@
 Questa pagina contiene le impostazioni che sono state usate dal Team di Gaia per la Stampa dei Tesserini usando la stampante **Zembra ZXP 8** al Jump di Dicembre 2014. I parametri sono stati migliorati successivamente (**Ottobre 2015**) grazie alla collaborazione dei Comitati Regionali del Lazio e della Sicilia.
 
-Le modifiche sono state fatte ai seguenti livelli:
+Per migliorare la qualità di stampa dei tesserini, è **fondamentale** seguire **SCRUPOLOSAMENTE** tutti i passi elencati in questa pagina.
+
+--
+
+Le modifiche sono state apportate ai seguenti livelli:
 
 1. **Impostazioni di Stampa**, usando il pannello di gestione della Stampante dei Driver Zebra;
 2. **Avanzate di Adobe Reader**, dalla schermata di stampa dello stesso programma.
